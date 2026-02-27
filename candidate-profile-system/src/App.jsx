@@ -1,0 +1,19 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+
+import Dashboard from "./pages/Dashboard";
+import ProfileView from "./pages/ProfileView";
+import EditProfile from "./pages/EditProfile";
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/profile" element={<ProfileView />} />
+         
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;
